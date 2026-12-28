@@ -138,3 +138,12 @@ php artisan serve --host=0.0.0.0 --port=8000
 **2 Akun Login Bawaan Seeder** (`Database\Seeders\UserSeeder`, kata sandi: `Password123!`):
 1. **Owner (Akses Penuh):** `owner@miejebew.local`
 2. **Admin & Operasional (Kasir, Dapur KDS, Kurir):** `admin@miejebew.local`
+
+
+**Para Kolaborator:**
+1. 
+2.
+3. 
+4. 
+5. 
+6. Adzan Nurdiktyo Febryyanto (D1A250032)
