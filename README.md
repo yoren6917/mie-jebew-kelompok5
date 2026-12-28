@@ -141,9 +141,9 @@ php artisan serve --host=0.0.0.0 --port=8000
 
 
 **Para Kolaborator:**
-1. 
-2.
-3. 
-4. 
-5. 
+1. (D1A250011)
+2. (D1A250012)
+3. (D1A250013)
+4. (D1A250014)
+5. (D1A250015)
 6. Adzan Nurdiktyo Febryyanto (D1A250032)
