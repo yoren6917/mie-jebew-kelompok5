@@ -1,0 +1,18 @@
+tolong siapkan wadah untuk API google maps javascript API
+tolong siapkan wadah untuk api gateway qris
+tolong siapkan agar google maps javascript api bisa membuat tarik pengiriman otomatis tergantung jarak
+tolong perbaiki agar makanan bisa stok porsi
+Perbaikan:
+- validasikan input data
+- alamat pake api MAP agar pengiriman dinamis sesuai jarak pengiriman
+- qris gateway
+- setiap validasi jika tidak sesuai akan diinformasikan secara langsung bukan setelah pencet checkout atau submit terlebih dahulu dan Informasi bahasanya jangan bahasa koding
+- tambahkan stok agar diinformasikan ketersediaan makanan masih ada atau habis atau bisa disebut status habis, tersedia, dan tidak lagi dijual diinformasikan secara otomatis dengan stok makanan atau stok perkiraan porsi
+validasi input email jika tidak ada "@" jangan dianggap
+valdiasi input buat password yang penting ada minimal satu hurup besar, minimal satu angka, dan minimal satu simbol dan minimal 8 karakter
+hapus di manajemen staf sebuah pilihan role, jadi tinggal owner dan admin. hapus data role dapur dan lainnya kecuali owner dan admin
+validasi no WA agar bisa diindentifikasi sebuah no telepon dari jumlah dan format yang tepat sehingga karakter huruf tidak diizinkan kecuali 0 didepan karakter
+alamat kalau delivery bisa langsung terbaca alamatnya dengan api. misal subang sadang langsung sugest lokasi yang sering atau bisa milih spesifiknya melalui map serta tarif pengiriman otomatis tergantung jarak. jadi "tarif pengiriman default" di bagian pengaturan website hak akses owner tolong hapus
+qris akan muncul setiap pesanan dibuat atau sudah berada di halaman pesanan setelah dibuat
+inputan yang lain juga kasih validasi harus sesuai datanya. jangan sampai menyisakan satupun inputan validasi
+di pos kasir juga sesuaikan inputannya seperti alamat ganti, nomor wa dan lainnya
