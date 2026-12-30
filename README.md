@@ -147,3 +147,4 @@ php artisan serve --host=0.0.0.0 --port=8000
 4. Vika Indriana (D1A250005)
 5. Viki Indriani (D1A250006)
 6. Adzan Nurdiktyo Febryyanto (D1A250032)
+7. ilham boy furtune (D1a250033)
