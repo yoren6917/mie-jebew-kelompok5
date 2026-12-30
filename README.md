@@ -143,7 +143,7 @@ php artisan serve --host=0.0.0.0 --port=8000
 **Para Kolaborator:**
 1. (D1A250011)
 2. (D1A250012)
-3. (D1A250013)
+3. Rivaldo Prayoga Suhendar Putra (D1A250008)
 4. Vika Indriana (D1A250005)
 5. Viki Indriani (D1A250006)
 6. Adzan Nurdiktyo Febryyanto (D1A250032)
