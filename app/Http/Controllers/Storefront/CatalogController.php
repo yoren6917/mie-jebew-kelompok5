@@ -57,10 +57,6 @@ class CatalogController extends Controller
 
     public function show(Product $product): View
     {
-        if (! $product->is_active) {
-            abort(404);
-        }
-
         $product->load(['category', 'platformPrices']);
 
         $relatedProducts = Product::query()

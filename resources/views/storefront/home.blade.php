@@ -114,9 +114,15 @@
                             <span class="text-lg font-extrabold text-[#8F1725]">Rp {{ number_format($product->website_price, 0, ',', '.') }}</span>
                         </div>
                         <div class="flex items-center gap-2">
-                            <a href="{{ route('catalog.show', $product->slug) }}" class="px-3.5 py-2.5 rounded-xl border border-[#242124]/15 text-xs font-bold text-[#242124] hover:border-[#8F1725] hover:text-[#8F1725] transition">
-                                Detail
-                            </a>
+                            @if(! $product->is_active || $product->is_discontinued)
+                                <button type="button" disabled class="px-3.5 py-2.5 rounded-xl border border-[#242124]/15 text-xs font-bold text-stone-400 bg-stone-100 cursor-not-allowed">
+                                    Detail
+                                </button>
+                            @else
+                                <a href="{{ route('catalog.show', $product->slug) }}" class="px-3.5 py-2.5 rounded-xl border border-[#242124]/15 text-xs font-bold text-[#242124] hover:border-[#8F1725] hover:text-[#8F1725] transition">
+                                    Detail
+                                </a>
+                            @endif
                             @if($product->isOrderable())
                                 <form method="POST" action="{{ route('cart.add') }}">
                                     @csrf
