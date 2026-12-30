@@ -1,6 +1,6 @@
 # Sistem Web Mie Jebew Aulia Subkot
 
-Aplikasi web manajemen pemesanan dan operasional berbasis **Laravel (MVC)** dan **PHP 8.3** untuk usaha kuliner **Mie Jebew Aulia Subkot**. Sistem ini melayani pemesanan pelanggan langsung melalui storefront (tanpa login) serta pengelolaan operasional internal (POS, Dapur KDS, Kurir & Pengiriman, Menu & Kategori, Keuangan, Laporan, dan Pengaturan) melalui **satu halaman login** dengan **2 akun internal** (`Owner` dan `Admin & Operasional`).
+Aplikasi web manajemen pemesanan dan operasional berbasis **Laravel (MVC)** dan **PHP 8.3** untuk usaha kuliner **Mie Jebew Aulia Subkot**. Sistem ini melayani pemesanan pelanggan langsung melalui storefront (tanpa login) serta pengelolaan operasional internal (POS, Dapur KDS, Kurir & Pengiriman, Menu & Kategori, Keuangan, Laporan, dan Pengaturan) melalui **satu halaman login** dengan **2 akun internal** (`Owner dan `Admin & Operasional`).
 
 Platform eksternal (**GoFood, GrabFood, ShopeeFood, dan WhatsApp**) disediakan pada halaman pelanggan **hanya sebagai tautan (*link* menuju)** ke aplikasi/chat eksternal masing-masing.
 
